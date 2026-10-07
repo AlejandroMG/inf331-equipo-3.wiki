@@ -1,0 +1,41 @@
+# RentSmart — Equipo 3
+
+Aplicación web para arrendar espacios entre particulares (salas de reuniones, estudios, cocinas, canchas y otros) por hora o por día: publicación, búsqueda, reserva y pago en línea.
+
+Proyecto de INF331 Pruebas de Software · Universidad Técnica Federico Santa María · Semestre 2, 2026.
+
+## Cómo partir
+
+- [Instalación y ejecución local](https://github.com/AlejandroMG/inf331-equipo-3#cómo-levantar-el-proyecto) (README)
+- [Cómo ejecutar las pruebas](Proyecto-Estrategia-de-pruebas#cómo-ejecutar-las-pruebas)
+
+## Entregas
+
+- [Entrega 1](Entrega-1): producto inicial y pruebas automatizadas · [Release `v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1)
+- [Entrega 2](Entrega-2): CI/CD (pendiente)
+- [Entrega 3](Entrega-3): pruebas E2E en el pipeline (pendiente)
+
+## Documentación del proyecto
+
+- [Resumen y alcance](Proyecto-Resumen-y-alcance)
+- [Requisitos y trazabilidad](Proyecto-Requisitos-y-trazabilidad)
+- [Arquitectura y tecnologías](Proyecto-Arquitectura-y-tecnologias)
+- [Estrategia de pruebas](Proyecto-Estrategia-de-pruebas)
+- [Supuestos y dependencias](Proyecto-Supuestos-y-dependencias)
+- [Evidencias](Proyecto-Evidencias)
+
+## Equipo
+
+| Rol | Integrante | GitHub | Dominio |
+|---|---|---|---|
+| A | [Alejandro Fierro] | [@AlejandroMG](https://github.com/AlejandroMG) | Cuentas, IA y administración |
+| B | [Renato Ramírez] | [@xReNatS](https://github.com/xReNatS) | Espacios y catálogo |
+| C | [Gonzalo Gutierrez] | [@gonzzza-lol](https://github.com/gonzzza-lol) | Reservas y pagos |
+
+Líder de equipo: [Nombre].
+
+## Recursos
+
+- [Repositorio](https://github.com/AlejandroMG/inf331-equipo-3) · [Issues y milestones](https://github.com/AlejandroMG/inf331-equipo-3/issues)
+- [Video Entrega 1]([link YouTube])
+- Documentación técnica versionada: carpeta [`docs/`](https://github.com/AlejandroMG/inf331-equipo-3/tree/main/docs) del repositorio
