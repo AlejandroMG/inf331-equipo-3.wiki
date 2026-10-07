@@ -12,7 +12,7 @@ Proyecto de INF331 Pruebas de Software · Universidad Técnica Federico Santa Ma
 ## Entregas
 
 - [Entrega 1](Entrega-1): producto inicial y pruebas automatizadas · [Release `v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1)
-- [Entrega 2](Entrega-2): CI/CD (pendiente)
+- [Entrega 2](Entrega-2): reservas, pagos, IA y CI/CD (pendiente)
 - [Entrega 3](Entrega-3): pruebas E2E en el pipeline (pendiente)
 
 ## Documentación del proyecto
@@ -28,14 +28,15 @@ Proyecto de INF331 Pruebas de Software · Universidad Técnica Federico Santa Ma
 
 | Rol | Integrante | GitHub | Dominio |
 |---|---|---|---|
-| A | [Alejandro Fierro] | [@AlejandroMG](https://github.com/AlejandroMG) | Cuentas, IA y administración |
-| B | [Renato Ramírez] | [@xReNatS](https://github.com/xReNatS) | Espacios y catálogo |
-| C | [Gonzalo Gutierrez] | [@gonzzza-lol](https://github.com/gonzzza-lol) | Reservas y pagos |
+| A | Alejandro Fierro | [@AlejandroMG](https://github.com/AlejandroMG) | Cuentas, IA y administración |
+| B | Renato Ramírez | [@xReNatS](https://github.com/xReNatS) | Espacios y catálogo |
+| C | Gonzalo Gutierrez | [@gonzzza-lol](https://github.com/gonzzza-lol) | Reservas y pagos |
 
-Líder de equipo: [Nombre].
+Líder de equipo: PENDIENTE_LIDER.
 
 ## Recursos
 
 - [Repositorio](https://github.com/AlejandroMG/inf331-equipo-3) · [Issues y milestones](https://github.com/AlejandroMG/inf331-equipo-3/issues)
-- [Video Entrega 1]([link YouTube])
+- [Video Entrega 1](PENDIENTE_LINK_VIDEO)
+- Release notes: [`CHANGELOG.md`](https://github.com/AlejandroMG/inf331-equipo-3/blob/main/CHANGELOG.md) · Cómo contribuir: [`CONTRIBUTING.md`](https://github.com/AlejandroMG/inf331-equipo-3/blob/main/CONTRIBUTING.md)
 - Documentación técnica versionada: carpeta [`docs/`](https://github.com/AlejandroMG/inf331-equipo-3/tree/main/docs) del repositorio
