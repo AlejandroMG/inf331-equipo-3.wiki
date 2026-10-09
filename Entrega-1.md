@@ -43,6 +43,7 @@ docker compose up -d
 cd rentsmart-back
 npm install
 npx prisma migrate dev
+npx prisma generate
 npm run seed
 npm run start:dev          # API en http://localhost:3000 · Swagger en http://localhost:3000/docs
 
