@@ -67,7 +67,7 @@ Usuarios de prueba (contraseña `Password123`): `admin@rentsmart.test`, `propiet
 - CI: [última ejecución en la rama de release](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37988185115), con lint, pruebas y build en verde.
 - Pull requests, ejemplos de código de pruebas y capturas: [Evidencias](Proyecto-Evidencias).
 - Release y tag: [`v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1).
-- Tablero JIRA y Slack/Discord: PENDIENTE_CAPTURAS_JIRA_SLACK
+- Gestión del trabajo: backlog en GitHub (issues con criterios de aceptación, prioridad y estimación, milestones por sprint) y avisos de GitHub en Discord. Capturas en [Evidencias](Proyecto-Evidencias#gestión-del-proyecto).
 
 ## Problemas encontrados y pendientes
 

@@ -28,6 +28,7 @@ El enunciado deja abiertos varios aspectos del producto. Estos son los supuestos
 | Stripe (modo test) | Pago de reservas (Entrega 2) | Sin dinero real; las pruebas simulan el webhook |
 | Proveedor de IA | Descripción de espacios (Entrega 2) | Por definir ([P-15](https://github.com/AlejandroMG/inf331-equipo-3/issues/82)); queda detrás de una interfaz con un simulador para las pruebas |
 | GitHub Actions | CI | Minutos gratuitos limitados |
+| GitHub (issues y milestones) y Discord | Tablero del proyecto y comunicación del equipo, en lugar de JIRA y Slack | El tablero depende de las etiquetas y los milestones del repositorio; los avisos de Discord se configuran con la integración de GitHub |
 | Docker | PostgreSQL de desarrollo y de test | Requisito para correr las pruebas de integración en local |
 
 ## Limitaciones técnicas

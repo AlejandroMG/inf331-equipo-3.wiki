@@ -51,8 +51,29 @@ it('al confirmar lo quita de la lista, actualiza los contadores y avisa', async 
 
 - Backlog con historias, criterios de aceptación, prioridad y estimación: [issues](https://github.com/AlejandroMG/inf331-equipo-3/issues) y [milestones](https://github.com/AlejandroMG/inf331-equipo-3/milestones).
 - Bitácora de cada sesión de trabajo con el porqué de las decisiones: [`docs/memory.md`](https://github.com/AlejandroMG/inf331-equipo-3/blob/main/docs/memory.md).
-- Tablero JIRA: PENDIENTE_CAPTURA_JIRA
-- Integración con Slack o Discord: PENDIENTE_CAPTURA_SLACK
+- Herramientas: GitHub (código, issues, milestones, etiquetas y pull requests) y Discord para la comunicación. **Usamos GitHub en lugar de JIRA** para el tablero, y Discord en lugar de Slack, que el enunciado permite. Así el backlog queda junto al código y cada pull request cierra su historia.
+
+### Backlog en GitHub
+
+Cada historia es un issue con su épica, responsable, sprint, prioridad (`debe`, `debería`, `podría`), estimación en puntos, criterios de aceptación y definición de terminado. Las etiquetas indican responsable, épica y prioridad, y los milestones agrupan los sprints.
+
+**Historias de un integrante, con etiquetas y sprint**
+
+![Backlog en GitHub](images/11-github-backlog-historias.png)
+
+**Una historia con sus criterios de aceptación, definición de terminado, estimación y el pull request que la cierra**
+
+![Historia con criterios de aceptación](images/12-github-historia-criterios.png)
+
+### Integración de GitHub con Discord
+
+El repositorio avisa en Discord cada pull request, revisión y push a las ramas principales.
+
+![Avisos de GitHub en Discord: revisión y cierre del PR 124](images/13-discord-pr-124.png)
+
+![Avisos de GitHub en Discord: merge del PR 123](images/14-discord-merge-pr-123.png)
+
+![Avisos de GitHub en Discord: PR 117 y 118 en develop](images/15-discord-pr-117-118.png)
 
 ## Capturas de la aplicación
 
