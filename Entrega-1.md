@@ -15,7 +15,7 @@ Construir la base de RentSmart (tema 1): un MVP con el CRUD de espacios, las fun
 | Listar | Catálogo paginado de espacios activos (`/`) | ✅ |
 | Buscar | Texto libre más filtros por tipo, precio, comuna y capacidad, y orden por precio o fecha. Los filtros quedan en la URL | ✅ |
 | Ver el detalle | Galería de fotos, descripción, precios, reglas, equipamiento y mapa con la zona aproximada | ✅ |
-| Agregar | "Publicar espacio": formulario por pasos con fotos; se guarda como borrador en cada paso | 🟡 Publicarlo requiere el horario semanal (DI-01), que todavía no se carga desde la app |
+| Agregar | "Publicar espacio": formulario por pasos con fotos y horario semanal; se guarda como borrador en cada paso y se publica cuando tiene los 7 datos obligatorios | ✅ |
 | Editar | "Editar" desde Mis espacios; activar y desactivar la publicación | ✅ |
 | Eliminar | "Eliminar" desde Mis espacios, con confirmación. Un espacio con reservas no se elimina: hay que desactivarlo | ✅ |
 
@@ -60,11 +60,11 @@ Usuarios de prueba (contraseña `Password123`): `admin@rentsmart.test`, `propiet
 
 **Cómo ejecutarlas:** ver [Estrategia de pruebas](Proyecto-Estrategia-de-pruebas#cómo-ejecutar-las-pruebas). En resumen: `npm test` y `npm run test:e2e` en `rentsmart-back`, y `npm test` en `rentsmart-front`.
 
-**Resultados:** 1140 pruebas automatizadas en verde en el CI de `main` (222 unitarias del back, 331 de integración y 587 del front), más las 20 de ES-08. Cobertura de líneas de las unitarias del back: 48,6 %.
+**Resultados:** 1438 pruebas automatizadas en verde en el CI: 343 unitarias y 454 de integración del back, y 641 del front. Cobertura de líneas de las unitarias del back: 45,6 %.
 
 ## Evidencia
 
-- CI: [última ejecución en `main`](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37684985281).
+- CI: [última ejecución en la rama de release](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37988185115), con lint, pruebas y build en verde.
 - Pull requests, ejemplos de código de pruebas y capturas: [Evidencias](Proyecto-Evidencias).
 - Release y tag: [`v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1).
 - Tablero JIRA y Slack/Discord: PENDIENTE_CAPTURAS_JIRA_SLACK
@@ -76,7 +76,8 @@ Usuarios de prueba (contraseña `Password123`): `admin@rentsmart.test`, `propiet
 | NestJS 12 se publica solo como ES Modules y Jest no lo carga con Node 22 | Fijamos Node 24.9+ para todo el equipo y el CI (decisión T-03) |
 | Pruebas que pasaban en local con Node 22 y fallaban en el CI con Node 24 (subida de archivos con MSW) | Corremos las pruebas con Node 24 antes de subir, igual que el CI |
 | PRs paralelos chocaban en el mismo archivo de bitácora | Las entradas de la bitácora de varios PRs se agrupan en uno solo |
-| Publicar un espacio desde la app requiere el horario semanal, que es de otro dominio (DI-01) | Los espacios publicados de la demo vienen del seed; DI-01 queda para la Entrega 2 |
+| Pruebas de integración que fallaban a veces en el CI: dos suites corrían en paralelo sobre la misma base y una cambiaba el total que la otra esperaba | Filtramos por datos propios de cada suite y usamos pares de estados que no se pueden encadenar en la prueba de concurrencia |
+| Guardar un favorito con peticiones simultáneas respondía 500 (lo descubrió una prueba de concurrencia) | Se corrigió con una inserción que ignora duplicados (#122) |
 
 **Pendiente para la Entrega 2:** reservar y pagar (Stripe en modo test), horario semanal y disponibilidad, panel del arrendatario, descripción de espacios con IA, administración de usuarios y despliegue.
 

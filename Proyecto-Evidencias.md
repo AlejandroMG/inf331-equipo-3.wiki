@@ -2,7 +2,7 @@
 
 ## Pruebas automatizadas
 
-- Último CI de `main` antes de la Entrega 1, con todo en verde: [GitHub Actions](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37684985281). Incluye 222 pruebas unitarias del back, 331 de integración de la API y 587 del front.
+- Último CI de la rama de release de la Entrega 1, con todo en verde: [GitHub Actions](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37988185115). Incluye 343 pruebas unitarias del back, 454 de integración de la API y 641 del front.
 - Historial del CI: [Actions](https://github.com/AlejandroMG/inf331-equipo-3/actions/workflows/ci.yml).
 - Resultados y cobertura por suite: [Estrategia de pruebas](Proyecto-Estrategia-de-pruebas#resultados-entrega-1).
 
@@ -56,4 +56,40 @@ it('al confirmar lo quita de la lista, actualiza los contadores y avisa', async 
 
 ## Capturas de la aplicación
 
-PENDIENTE_CAPTURAS: catálogo con filtros, detalle con galería y mapa, formulario de publicar, panel "Mis espacios" (con el diálogo de eliminar) y administración de espacios, en escritorio y a 375 px. Se suben arrastrándolas al editor de la Wiki.
+Capturas tomadas el 9 de octubre de 2026 sobre la aplicación corriendo en local, con los datos de prueba (seed).
+
+### Escritorio
+
+**Catálogo con todos los espacios, tipos y filtros**
+
+![Catálogo](images/01-catalogo.png)
+
+**Búsqueda por texto y orden por precio**
+
+![Búsqueda y orden](images/02-catalogo-busqueda-orden.png)
+
+**Detalle con foto, reglas, horario y mapa con la zona aproximada**
+
+![Detalle del espacio](images/03-detalle-galeria-mapa.png)
+
+**Publicar un espacio: formulario por pasos y lista de lo necesario para publicar**
+
+![Publicar un espacio](images/04-publicar-espacio.png)
+
+**Panel «Mis espacios» del propietario**
+
+![Mis espacios](images/05-mis-espacios.png)
+
+**Eliminar un espacio, con confirmación**
+
+![Confirmar eliminar](images/06-mis-espacios-eliminar.png)
+
+**Administración de espacios (bloquear con motivo)**
+
+![Administración](images/07-admin-espacios.png)
+
+### Móvil (375 px)
+
+| Catálogo | Detalle |
+|---|---|
+| ![Catálogo en móvil](images/08-movil-catalogo.png) | ![Detalle en móvil](images/09-movil-detalle.png) |

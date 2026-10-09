@@ -35,4 +35,4 @@ El enunciado deja abiertos varios aspectos del producto. Estos son los supuestos
 - **Node.js 24.9 o superior.** NestJS 12 se publica solo como ES Modules y Jest necesita Node 24.9+ para cargarlo. Con Node 22 el back compila, pero las pruebas no corren.
 - **Base de datos para la integración.** Las pruebas de integración necesitan PostgreSQL (Docker en local, un servicio en el CI). Sin Docker solo corren las unitarias y las del front.
 - **jsdom no calcula estilos.** Las pruebas del front no verifican contraste de color ni tamaños táctiles; esos se revisan a mano en un navegador.
-- **Dependencia entre dominios.** Publicar desde la app requiere el horario semanal (DI-01, del dominio de reservas). Mientras no exista, los espacios publicados de la demo vienen del seed.
+- **Dependencia entre dominios.** Publicar un espacio exige el horario semanal (DI-01), que pertenece al dominio de reservas. Ya está integrado; cualquier cambio en el modelo del horario afecta el formulario de publicar y las reglas de publicación.

@@ -7,7 +7,7 @@
 - **Automatizadas y en el CI.** Todas corren en GitHub Actions en cada pull request; un PR no se mergea con el CI en rojo.
 - **Pirámide de pruebas.** Muchas unitarias rápidas, integración contra una base de datos real para lo que toca la BD, y E2E con navegador solo para los flujos críticos (Entrega 3).
 
-Herramienta inscrita en Aula: **PENDIENTE_HERRAMIENTA**.
+**Herramientas de testing declaradas:** Jest + Supertest (unitarias e integración del back), Playwright (E2E del flujo publicar → buscar → reservar, en la Entrega 3) y la cobertura integrada de Jest (`--coverage`). Para el front sumamos Vitest + React Testing Library, que son compatibles con Vite.
 
 ## Niveles y herramientas
 
@@ -18,7 +18,7 @@ Herramienta inscrita en Aula: **PENDIENTE_HERRAMIENTA**.
 | Front: componentes y lógica | **Vitest** + **React Testing Library** + **user-event** + **MSW** | Pantallas como las ve el usuario: se buscan elementos por su rol y nombre accesible, se interactúa con el teclado y el mouse, y la API se simula con MSW | `rentsmart-front/src/**/*.test.ts(x)` |
 | Accesibilidad | **axe-core** sobre las pantallas reales | Nombres, etiquetas, roles, encabezados y ARIA (WCAG 2.2 AA) | `rentsmart-front/src/test/a11y.test.tsx` |
 | Calidad estática | oxlint (con tipos) y ESLint, compilación de TypeScript | Errores de tipos y malas prácticas antes de correr las pruebas | CI |
-| E2E con navegador | Playwright o Selenium | Flujo completo registro → publicar → buscar → reservar → pagar | Entrega 3 ([QA-01](https://github.com/AlejandroMG/inf331-equipo-3/issues/64)) |
+| E2E con navegador | **Playwright** | Flujo completo registro → publicar → buscar → reservar → pagar | Entrega 3 ([QA-01](https://github.com/AlejandroMG/inf331-equipo-3/issues/64)) |
 
 ### Por qué estas herramientas
 
@@ -57,18 +57,18 @@ npm test
 
 ## Resultados (Entrega 1)
 
-Último CI de `main` antes de la entrega ([ejecución](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37684985281)):
+Último CI de la rama de release ([ejecución](https://github.com/AlejandroMG/inf331-equipo-3/actions/runs/37988185115)):
 
 | Suite | Pruebas | Resultado |
 |---|---|---|
-| Unitarias del back (Jest) | 222 | ✅ todas pasan |
-| Integración de la API (Jest + Supertest) | 331 | ✅ todas pasan |
-| Front (Vitest + RTL + MSW, 45 archivos) | 587 | ✅ todas pasan |
-| **Total** | **1140** | |
+| Unitarias del back (Jest) | 343 | ✅ todas pasan |
+| Integración de la API (Jest + Supertest) | 454 | ✅ todas pasan |
+| Front (Vitest + RTL + MSW, 48 archivos) | 641 | ✅ todas pasan |
+| **Total** | **1438** | |
 
 ES-08 (eliminar un espacio) suma 8 unitarias, 7 de integración y 5 del front.
 
-**Cobertura de las unitarias del back:** 48,6 % de líneas y 41,5 % de ramas. Es baja a propósito en controladores y DTOs: esos los ejercitan las pruebas de integración, que hoy no suman a la cobertura. En los módulos con más lógica: `spaces` 63 %, `catalog` 63 %, `storage` 82 %, `auth/guards` 100 %.
+**Cobertura de las unitarias del back:** 45,6 % de líneas y 39,2 % de ramas. Es baja a propósito en controladores y DTOs: esos los ejercitan las pruebas de integración, que hoy no suman a la cobertura. En los módulos con más lógica de las unitarias: `spaces` 56 %, `storage` 82 %, `auth/guards` 100 %, `config` 100 %. Unir ambos niveles en un solo informe es parte de la Entrega 2.
 
 ## Cómo evoluciona
 

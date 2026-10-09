@@ -31,7 +31,7 @@ El detalle (módulos, modelo de datos, flujo de reserva y pago, variables de ent
 | Datos | PostgreSQL 17 (Docker) | Base de datos de desarrollo y de test | Base de test separada en el puerto 5433 |
 | Fotos | Supabase Storage | Almacenamiento de imágenes | Tras una interfaz `StorageService`; los tests usan disco local |
 | CI | GitHub Actions | Lint, pruebas, cobertura y build en cada PR | Levanta su propio PostgreSQL para la integración |
-| Pruebas | Jest, Supertest, Vitest, React Testing Library, MSW, axe-core | Ver [Estrategia de pruebas](Proyecto-Estrategia-de-pruebas) | |
+| Pruebas | Jest, Supertest, Vitest, React Testing Library, MSW, axe-core, Playwright (E2E, Entrega 3) | Ver [Estrategia de pruebas](Proyecto-Estrategia-de-pruebas) | |
 
 ## Estructura del repositorio
 
