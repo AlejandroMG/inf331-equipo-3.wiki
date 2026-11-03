@@ -1,6 +1,6 @@
 # Entrega 2
 
-Integración continua y mejoras de RentSmart · 2026 · [Video](https://youtu.be/zKFLx1eNErI)
+Integración continua y mejoras de RentSmart · 2026 · [Video](https://youtu.be/YdUN9zQ58AY)
 
 ## Objetivo de la entrega
 
