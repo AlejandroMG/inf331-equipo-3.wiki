@@ -13,7 +13,7 @@ Proyecto de INF331 Pruebas de Software · Universidad Técnica Federico Santa Ma
 
 - [Entrega 1](Entrega-1): producto inicial y pruebas automatizadas · [Release `v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1)
 - [Entrega 2](Entrega-2): reservas, pagos, IA y CI/CD (pendiente)
-- [Entrega 3](Entrega-3): pruebas E2E en el pipeline (pendiente)
+- [Entrega 3](Entrega-3): 25 pruebas E2E/UI con Selenium integradas al pipeline de GitHub Actions
 
 ## Documentación del proyecto
 
