@@ -1,6 +1,6 @@
 # Entrega 1
 
-Construcción inicial de la aplicación y pruebas automatizadas · 9 de octubre de 2026 · Release [`v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1) · [Video](PENDIENTE_LINK_VIDEO)
+Construcción inicial de la aplicación y pruebas automatizadas · 9 de octubre de 2026 · Release [`v1.0-entrega1`](https://github.com/AlejandroMG/inf331-equipo-3/releases/tag/v1.0-entrega1) · [Video](https://youtu.be/QrpY-6-MbvQ)
 
 ## Objetivo de la entrega
 
