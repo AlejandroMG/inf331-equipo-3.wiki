@@ -37,6 +37,6 @@ Líder de equipo: Renato Ramírez ([@xReNatS](https://github.com/xReNatS)).
 ## Recursos
 
 - [Repositorio](https://github.com/AlejandroMG/inf331-equipo-3) · [Issues y milestones](https://github.com/AlejandroMG/inf331-equipo-3/issues)
-- Videos: [Entrega 1](https://youtu.be/QrpY-6-MbvQ) · [Entrega 2](https://youtu.be/YdUN9zQ58AY)
+- Videos: [Entrega 1](https://youtu.be/QrpY-6-MbvQ) · [Entrega 2](https://youtu.be/YdUN9zQ58AY) · [Entrega 3](https://youtu.be/BXYN_tfirII)
 - Release notes: [`CHANGELOG.md`](https://github.com/AlejandroMG/inf331-equipo-3/blob/main/CHANGELOG.md) · Cómo contribuir: [`CONTRIBUTING.md`](https://github.com/AlejandroMG/inf331-equipo-3/blob/main/CONTRIBUTING.md)
 - Documentación técnica versionada: carpeta [`docs/`](https://github.com/AlejandroMG/inf331-equipo-3/tree/main/docs) del repositorio
